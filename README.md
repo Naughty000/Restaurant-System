@@ -1,39 +1,34 @@
 # Restaurant Management System
 
-A full-stack restaurant website with a React frontend and a Node.js backend. Visitors can browse the menu, reserve a table and send a message to the restaurant.
+A full-stack restaurant website called **Gourmet**, with a React frontend and a Node.js backend. Visitors can browse a searchable menu, reserve a table, and contact the restaurant. The site also has login, sign-up and a management portal entry point.
 
 **Live demo:** [resturant-system-6hax.vercel.app](https://resturant-system-6hax.vercel.app/)
 
 **Stack:** React · HTML · CSS · Node.js · Express
 
-## Demo
-
-
-
-https://github.com/user-attachments/assets/332a870b-596b-41fa-a4e3-9cd7c7607b5a
-
-
-
-*A short walkthrough of the main flows.*
-
 ## Screenshots
+
+<img src="images/home.png" width="900" alt="Gourmet home page">
+<br>Home page
 
 <table>
 <tr>
-<td><img src="images/home.png" width="440"><br>Home page</td>
-<td><img src="images/menu.png" width="440"><br>Menu</td>
+<td><img src="images/menu.png" width="440"><br>Menu with search and filters</td>
+<td><img src="images/reservation.png" width="440"><br>Table reservation</td>
 </tr>
 <tr>
-<td><img src="images/reservation.png" width="440"><br>Table reservation</td>
-<td><img src="images/contact.png" width="440"><br>Contact form</td>
+<td colspan="2"><img src="images/contact.png" width="700"><br>Contact page</td>
 </tr>
 </table>
 
 ## Features
 
-- **Menu display:** browse the restaurant's dishes
-- **Table reservations:** book a table through a form
-- **Contact form:** send a message to the restaurant
+- **Menu:** 19 dishes with photos, a search box, and filters by food category and food type
+- **Dietary tags:** each dish is marked Halal, Non-Halal or Vegetarian, with a count of each at the top of the page
+- **Table reservations:** choose a date, a time slot (6, 7, 8 or 9 PM), the number of guests and a table type (window table for 2, center table for 4, private booth for 6, family table for 8)
+- **Ordering:** a cart and a Start Ordering button
+- **Accounts:** Login and Sign Up, plus a Management Portal entry point
+- **Contact page:** address, phone, email, opening hours, social links and a message form
 
 ## Tech stack
 
@@ -84,21 +79,17 @@ The app opens at http://localhost:3000.
 
 ## What I learned
 
-- Building a React frontend that talks to an Express backend
-- Handling form input and validation for reservations and contact messages
+- Building a multi-page React app that talks to an Express backend
+- Filtering and searching a list of items in the UI
+- Building forms for reservations and contact messages
 - Deploying a React app on Vercel
 
 ## Next steps
 
-- [ ] Staff login and an orders dashboard
-- [ ] Save reservations in a database
+- [ ] Save reservations and orders in a database
 - [ ] Email confirmation for bookings
+- [ ] Demo video of the full flow
 
 ## Author
 
 Arooj Abbas · [GitHub](https://github.com/Naughty000) · [LinkedIn](https://linkedin.com/in/arooj-abbas-80110a3a7)
-
-https://github.com/user-attachments/assets/2ec01b4b-fb60-4dad-8752-c76feffd2765
-
-
-
