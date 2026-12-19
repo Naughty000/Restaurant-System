@@ -6,6 +6,13 @@ A full-stack restaurant website called **Gourmet**, with a React frontend and a 
 
 **Stack:** React · HTML · CSS · Node.js · Express
 
+## Demo
+
+https://github.com/user-attachments/assets/6e602c4d-27a6-401c-a470-66493c904206
+
+
+A short walkthrough of the main flows.
+
 ## Screenshots
 
 <img src="images/home.png" width="900" alt="Gourmet home page">
